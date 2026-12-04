@@ -316,6 +316,16 @@ export function HomeView() {
                       </li>
                     ))}
                   </ul>
+                  <ul className="mt-5 flex flex-wrap gap-2">
+                    {role.stack.map((tag) => (
+                      <li
+                        key={tag}
+                        className="rounded-full border border-white/20 px-3 py-1 text-xs text-ivory"
+                      >
+                        {tag}
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               </li>
             ))}

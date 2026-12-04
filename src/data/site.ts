@@ -364,6 +364,7 @@ export type Role = {
   period: string;
   place: string;
   points: string[];
+  stack: string[];
 };
 
 export const roles: Role[] = [
@@ -377,6 +378,7 @@ export const roles: Role[] = [
       "Theme revamps for product detail, homepage, and authentication.",
       "About 96 deliverables, including 14 new .NET APIs and 22 API upgrades.",
     ],
+    stack: ["Magento", "Adobe Commerce", ".NET", "REST"],
   },
   {
     org: "GBIT India Pvt Ltd",
@@ -388,6 +390,7 @@ export const roles: Role[] = [
       "RabbitMQ and Azure Functions pipeline syncing quotes to PostgreSQL.",
       "GraphQL and REST for catalog, quote, and customer pricing.",
     ],
+    stack: ["Magento", "GraphQL", "RabbitMQ", "PostgreSQL", "Azure"],
   },
   {
     org: "Aseelapp.com",
@@ -399,6 +402,7 @@ export const roles: Role[] = [
       "Geo pricing, Algolia search, Stripe, Link, and subscriptions.",
       "OpenAPI and REST for two-way mobile synchronization.",
     ],
+    stack: ["Magento", "Algolia", "Stripe", "OpenAPI", "REST"],
   },
   {
     org: "Trillion-bits India Pvt Ltd",
@@ -410,6 +414,7 @@ export const roles: Role[] = [
       "Bundle products of up to 32 SKUs, plus grouped options and GST invoicing.",
       "PayU, Stripe, and live carrier shipping rates.",
     ],
+    stack: ["Magento", "PHP", "Stripe", "PayU"],
   },
   {
     org: "Al-Kindi Groups",
@@ -421,6 +426,7 @@ export const roles: Role[] = [
       "Dear Inventory, FreshChat, WhatsApp, MADA, Tabby, Aramex, SMSA, and UPS.",
       "Nexcess with Varnish, Redis, and CDN.",
     ],
+    stack: ["Magento", "Python", "Redis", "Varnish"],
   },
   {
     org: "KLOC Technologies Pvt Ltd",
@@ -432,6 +438,7 @@ export const roles: Role[] = [
       "Dear Inventory, WhatsApp, and FreshChat integrations.",
       "MySQL and indexing work on the checkout path.",
     ],
+    stack: ["Magento", "PHP", "MySQL"],
   },
   {
     org: "KVKK Fashions Pvt Ltd",
@@ -443,6 +450,7 @@ export const roles: Role[] = [
       "In-store purchase module tying retail counters to the catalog.",
       "Affiliate tracking on the product page.",
     ],
+    stack: ["Magento", "PHP", "MySQL"],
   },
   {
     org: "Mavin Infotech Pvt Ltd",
@@ -453,6 +461,7 @@ export const roles: Role[] = [
       "NAACP Image Awards voting and live tabulation in Core PHP.",
       "Electroparts migrated from Magento 1.9 to Magento 2.",
     ],
+    stack: ["PHP", "MySQL", "Magento"],
   },
 ];
 
