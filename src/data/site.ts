@@ -1,3 +1,9 @@
+function publicSiteUrl() {
+  const raw = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3010").trim();
+  const withProtocol = /^https?:\/\//i.test(raw) ? raw : `https://${raw}`;
+  return withProtocol.replace(/\/$/, "");
+}
+
 export const site = {
   name: "S&M Technologies",
   person: "Shravan Pathipaka",
@@ -9,7 +15,7 @@ export const site = {
   whatsapp: "https://wa.me/919014814809",
   instagram: "https://www.instagram.com/s_and_m_technologies/",
   linkedin: "https://www.linkedin.com/in/shravanpathipaka/",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3010",
+  url: publicSiteUrl(),
   resume: "/shravan-pathipaka-resume.pdf",
 } as const;
 
