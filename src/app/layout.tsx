@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
-import { Instrument_Sans, Manrope } from "next/font/google";
+import localFont from "next/font/local";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { site } from "@/data/site";
 import "./globals.css";
 
-const display = Instrument_Sans({
-  weight: ["500", "600", "700"],
-  style: ["normal", "italic"],
-  subsets: ["latin"],
+const display = localFont({
+  src: [
+    { path: "../fonts/instrument-sans-latin.woff2", weight: "500 700", style: "normal" },
+    { path: "../fonts/instrument-sans-latin-italic.woff2", weight: "500 700", style: "italic" },
+  ],
   variable: "--font-serif",
   display: "swap",
 });
 
-const sans = Manrope({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
+const sans = localFont({
+  src: [{ path: "../fonts/manrope-latin.woff2", weight: "400 700", style: "normal" }],
   variable: "--font-sans",
   display: "swap",
 });
